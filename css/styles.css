@@ -1,0 +1,244 @@
+body{
+background: linear-gradient(135deg,#ff7eb3,#ff9bd2,#ffcce2);
+font-family: Georgia, serif;
+display:flex;
+justify-content:center;
+align-items:flex-start;
+min-height:100vh;
+margin:0;
+padding-top:40px;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.contenedor{
+background: rgb(255,203,239);
+padding:60px 40px;
+border-radius:85px;
+text-align:center;
+
+width:90%;
+max-width:500px;
+
+margin:auto;
+position:relative;
+box-shadow:0 0 25px rgba(255,255,255,0.6);
+border:3px solid #ff9bd2;
+
+animation:flotar 3s ease-in-out infinite;
+}
+
+@keyframes flotar{
+0%{transform:translateY(0px);}
+50%{transform:translateY(-10px);}
+100%{transform:translateY(0px);}
+}
+
+/* INPUT */
+input{
+padding:10px;
+width:80%;
+border-radius:10px;
+border:none;
+margin:15px 0;
+font-size:16px;
+text-align:center;
+}
+
+progress{
+width:80%;
+height:10px;
+margin-top:10px;
+}
+
+/* BOTONES */
+button{
+padding:10px 15px;
+border:none;
+border-radius:10px;
+background-color:#ff5aa4;
+color:white;
+cursor:pointer;
+font-size:15px;
+transition:0.3s;
+}
+
+button:hover{
+background-color:#c94492;
+transform:scale(1.05);
+}
+
+/* BOTON REINICIAR */
+#reiniciar{
+background:#9e5489;
+margin-top:15px;
+}
+
+/* MENSAJE */
+#msg{
+margin-top:15px;
+font-weight:bold;
+color:#6b1342;
+}
+
+/* HISTORIAL */
+.historial{
+position:absolute;
+right:-260px;
+top:50%;
+transform:translateY(-50%);
+background:#c94492;
+color:#ffcce2;
+padding:20px;
+border-radius:20px;
+width:200px;
+text-align:center;
+box-shadow:0 8px 20px rgba(92,9,68,0.2);
+}
+
+.historial p{
+margin:0;
+font-size:18px;
+color:#ffd6ec;
+}
+
+/* LISTA DE HISTORIAL */
+#historial{
+margin-top:10px;
+font-size:16px;
+line-height:1.6;
+word-wrap:break-word;
+list-style:none;
+padding:0;
+}
+
+#historial li{
+background:#ff9bd2;
+color:#6b1342;
+margin:5px 0;
+padding:5px;
+border-radius:8px;
+}
+
+/* TITULOS */
+h1{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:10px;
+color:#6b1342;
+font-size:38px;
+letter-spacing:3px;
+text-align:center;
+white-space:nowrap;
+
+text-shadow:
+0 0 5px #ff9bd2,
+0 0 10px #ff9bd2,
+0 0 20px #ff5aa4;
+
+animation:brilloTitulo 2s infinite alternate;
+}
+
+p{
+color:#6b1342;
+font-size:16px;
+}
+
+.castillo-img{
+width:80%;
+max-width:260px;
+border-radius:20px;
+margin:20px 0;
+box-shadow:0 10px 25px rgba(0,0,0,0.25);
+}
+/* EFECTO MAGICO SUAVE */
+
+
+
+.estrellas{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+overflow:hidden;
+}
+
+.estrellas span{
+position:absolute;
+color:white;
+font-size:20px;
+animation:caer 6s linear infinite;
+}
+
+
+@keyframes caer{
+0%{
+transform:translateY(-100px) rotate(0deg);
+opacity:0;
+}
+50%{
+opacity:1;
+}
+100%{
+transform:translateY(100vh) rotate(360deg);
+opacity:0;
+}
+}
+
+@keyframes sacudir{
+0%{transform:translateX(0);}
+25%{transform:translateX(-5px);}
+50%{transform:translateX(5px);}
+75%{transform:translateX(-5px);}
+100%{transform:translateX(0);}
+}
+
+@keyframes brilloTitulo{
+0%{
+text-shadow:
+0 0 5px #ff9bd2,
+0 0 10px #ff9bd2,
+0 0 20px #ff5aa4;
+}
+
+100%{
+text-shadow:
+0 0 10px #ffcce2,
+0 0 20px #ff9bd2,
+0 0 30px #ff5aa4;
+}
+}
+
+@media (max-width:768px){
+
+.historial{
+position:relative;
+right:0;
+top:auto;
+transform:none;
+margin-top:20px;
+width:100%;
+}
+
+.contenedor{
+padding:40px 20px;
+border-radius:40px;
+}
+
+h1{
+font-size:28px;
+}
+
+input{
+width:100%;
+}
+
+progress{
+width:100%;
+}
+
+}
+
+

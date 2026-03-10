@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Juego Número Mágico 1.0</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h1>
+<span class="castillo">🏰</span>
+CASTILLO MÁGICO
+<span class="brillo">✨</span>
+</h1>
+<img src="img/castillo.jpg "  width="280"   class="castillo-img">
+
+<p>Bienvenid@ al castillo mágico.</p>
+
+<p>Recuerda: Solo tienes 10 intentos antes de que la puerta se cierre para siempre.</p>
+<input type="number" id="numUsuario" placeholder="Ingresa el número del hechizo">
+
+<button onclick="verificarNum()">VERIFICAR</button>
+
+<p id="msg"></p>
+
+<p><b>INTENTO ACTUAL:</b> <span id="contador">1</span></p>
+
+<progress id="barraIntentos" value="1" max="10"></progress>
+
+<div class="historial">
+<p><b>Intentos del aventurero:</b></p>
+<ul id="historial"></ul>
+</div>
+
+<button id="reiniciar" onclick="reiniciarJuego()" style="display:none;">
+Quiero jugar nuevamente
+</button>
+
+</div>
+
+<!-- Librería -->
+<!-- Librerías -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<script src="js/script.js"></script>
+
+</body>
+
+<div class="estrellas">
+<span style="left:10%"><img src="img/brillo.png " width="28"></span>
+<span style="left:25%"><img src="img/brillo.png "width="28"></span>
+
+<span style="left:70%"><img src="img/brillo.png "width="28"></span>
+<span style="left:85%"><img src="img/brillo.png "width="28"></span>
+</div>
+
+</html>
